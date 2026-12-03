@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/charankota1/leetcode/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/charankota1/leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/charankota1/leetcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/charankota1/leetcode/tree/master/0054-spiral-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/charankota1/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/charankota1/leetcode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/charankota1/leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/charankota1/leetcode/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/charankota1/leetcode/tree/master/2523-closest-prime-numbers-in-range) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/charankota1/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/charankota1/leetcode/tree/master/0054-spiral-matrix) |
 ## Simulation
 |  |
