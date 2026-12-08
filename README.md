@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/charankota1/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0198-house-robber](https://github.com/charankota1/leetcode/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/charankota1/leetcode/tree/master/0204-count-primes) |
+| [2256-minimum-average-difference](https://github.com/charankota1/leetcode/tree/master/2256-minimum-average-difference) |
 | [3483-unique-3-digit-even-numbers](https://github.com/charankota1/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Union-Find
 |  |
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/charankota1/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/charankota1/leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
