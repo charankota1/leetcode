@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/charankota1/leetcode/tree/master/0206-reverse-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/charankota1/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Backtracking
 |  |
@@ -144,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/charankota1/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/charankota1/leetcode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
